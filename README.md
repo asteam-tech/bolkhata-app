@@ -1,2 +1,4 @@
-# bolkhata-app
-Official Android app releases for BolKhata — Digital Udhaar &amp; Khata Management App by AS Team Tech.
+# BolKhata — Digital Udhaar & Khata App
+Official Android App by **AS Team Tech**.
+
+### [⬇️ Download Latest BolKhata APK](https://github.com/asteam-tech/bolkhata-app/releases/latest)
